@@ -36,7 +36,7 @@ The supplied v0 copy is preserved except for the Records Annex's former coming-s
 
 In Settings → Pages, choose **Deploy from a branch**, then select **main** and **/(root)** and save. Once GitHub finishes publishing, the site will be available at:
 
-https://7wygg6bk2n-cmyk.github.io/Northridge/
+https://marginfold-commons.github.io/Northridge/
 
 All links and assets use relative paths, so the site works under the repository subpath. The text is present directly in the HTML; no JavaScript or sign-in is needed to read it. Whether a particular AI can retrieve the published address must still be tested with its web reader.
 
